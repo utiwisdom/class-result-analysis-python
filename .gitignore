@@ -1,0 +1,24 @@
+# Environments
+venv/
+.venv/
+env/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets (none used here, kept as a safeguard)
+.env
+*.env
+
+# Editor
+.vscode/
+
+# PRIVACY: real student data stays local
+data/*
+!data/README.md
+outputs/*.csv
+outputs/*.xlsx
+outputs/01_top10.png
+outputs/06_heatmap.png
